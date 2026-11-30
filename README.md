@@ -13,7 +13,7 @@ A small full-stack store built for CodeAlpha Full Stack Development Task 1. It u
 
 ## Run locally
 
-Requires Node.js 22 or newer (uses the built-in SQLite module).
+Requires Node.js 22–24 (uses the built-in SQLite module).
 
 ```bash
 npm install
