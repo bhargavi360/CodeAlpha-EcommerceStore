@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f3">
+  <meta name="description" content="Thoughtful everyday goods, made to be kept.">
+  <title>Goodkind — Thoughtful things for every day</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="announcement">A little something good: complimentary shipping on orders over $100</div>
+  <header class="site-header">
+    <button class="menu-button" id="menu-button" aria-label="Open menu">☰</button>
+    <a class="brand" href="#home" aria-label="Goodkind home">goodkind<span>.</span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#shop">Shop all</a><a href="#shop" data-category-link="Home">Home</a><a href="#shop" data-category-link="Accessories">Accessories</a><a href="#story">Our story</a>
+    </nav>
+    <div class="header-actions"><button id="account-button" class="text-button">Account</button><button id="cart-button" class="cart-button" aria-label="Open shopping bag">Bag <span id="cart-count">0</span></button></div>
+  </header>
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy"><p class="eyebrow">A slower kind of everyday</p><h1>Thoughtful things<br>for <em>every day.</em></h1><p>Little essentials, made with care and chosen to last. Find your new favorite thing.</p><a class="button button-dark" href="#shop">Find your good thing <span>↗</span></a><div class="hero-note"><span class="note-star">✳</span><span>Considered goods.<br>Made to be kept.</span></div></div>
+      <div class="hero-image"><img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1500&q=90" alt="Warm, sunlit independent lifestyle shop"><div class="image-caption">GOOD THINGS, GATHERED WITH CARE</div><div class="hero-sticker">A GOOD<br>PLACE TO<br>LAND <span>✳</span></div></div>
+    </section>
+    <div class="values-strip"><span>✳ Thoughtfully sourced</span><span>✳ Made for real life</span><span>✳ Small things, big joy</span><span>✳ Thoughtfully sourced</span></div>
+    <section class="shop-section" id="shop"><div class="section-heading"><div><p class="eyebrow">The good stuff</p><h2>Meet your new <em>favorites.</em></h2></div><a class="underlined-link" href="#shop" id="view-all">Shop everything <span>↗</span></a></div>
+      <div class="shop-controls"><div class="category-tabs" id="category-tabs"><button class="tab active" data-category="All">Everything</button><button class="tab" data-category="Home">Home</button><button class="tab" data-category="Accessories">Accessories</button><button class="tab" data-category="Stationery">Stationery</button></div><div class="shop-tools"><label class="search-box"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Find something…" aria-label="Search products"></label><select id="sort" aria-label="Sort products"><option value="featured">Featured</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option></select></div></div>
+      <div class="product-grid" id="product-grid" aria-live="polite"></div>
+    </section>
+    <section class="story-section" id="story"><div class="story-image"><img src="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=1200&q=85" alt="Handmade homewares arranged in a calm, natural interior"></div><div class="story-copy"><p class="eyebrow">A little more meaning</p><h2>Less, but<br><em>lovelier.</em></h2><p>We believe the things we bring into our lives should earn their place there. That’s why we look for good materials, thoughtful makers, and pieces that feel like you.</p><a class="underlined-link" href="#shop">A little about us <span>↗</span></a></div></section>
+    <section class="newsletter"><span class="newsletter-star">✳</span><p class="eyebrow">A note from us</p><h2>Good things, <em>in your inbox.</em></h2><p>New finds, little rituals, and a good reason to take a breath.</p><form id="newsletter-form"><input type="email" placeholder="Your email address" aria-label="Your email address" required><button aria-label="Subscribe">↗</button></form><small>Just the good stuff. Unsubscribe any time.</small></section>
+  </main>
+  <footer><a class="brand" href="#home">goodkind<span>.</span></a><p>Thoughtful things for every day.</p><div><a href="#shop">Shop</a><a href="#story">Our story</a><button id="orders-button">My orders</button></div><small>© <span id="year"></span> Goodkind Goods. Made for the everyday.</small></footer>
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="cart-drawer" aria-label="Shopping bag" aria-hidden="true"><div class="drawer-header"><div><p class="eyebrow">Your good things</p><h2>Your bag <span id="drawer-count"></span></h2></div><button class="icon-button" data-close aria-label="Close bag">×</button></div><div class="shipping-progress"><p id="shipping-message">You're a little way from free shipping.</p><div class="progress-track"><span id="shipping-progress"></span></div></div><div class="cart-items" id="cart-items"></div><div class="cart-bottom"><div class="subtotal"><span>Subtotal</span><strong id="subtotal">$0.00</strong></div><p>Shipping & taxes are calculated at checkout.</p><button class="button button-dark checkout-button" id="checkout-button">Continue to checkout <span>↗</span></button><button class="continue-shopping" data-close>Keep looking around</button></div></aside>
+  <div class="modal" id="product-modal" aria-hidden="true"><button class="icon-button modal-close" data-close aria-label="Close product details">×</button><div id="product-detail"></div></div>
+  <div class="modal auth-modal" id="auth-modal" aria-hidden="true"><button class="icon-button modal-close" data-close aria-label="Close account">×</button><div id="auth-content"></div></div>
+  <div class="modal checkout-modal" id="checkout-modal" aria-hidden="true"><button class="icon-button modal-close" data-close aria-label="Close checkout">×</button><div id="checkout-content"></div></div>
+  <div class="modal orders-modal" id="orders-modal" aria-hidden="true"><button class="icon-button modal-close" data-close aria-label="Close orders">×</button><div id="orders-content"></div></div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="/app.js" defer></script>
+</body>
+</html>

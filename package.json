@@ -1,0 +1,14 @@
+{
+  "name": "codealpha-ecommerce-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A full-stack e-commerce store built for CodeAlpha Task 1.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "dev": "node --watch server.js" },
+  "engines": { "node": ">=22" },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1"
+  }
+}
